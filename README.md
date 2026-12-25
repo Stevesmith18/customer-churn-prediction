@@ -33,7 +33,7 @@ Contract type is by far the most important feature in the model.
 You need Python 3. The trained model is included, so you do not have to run the notebook first.
 
 ```
-pip install -r requirements.txt "pandas<3"
+pip install -r requirements.txt
 streamlit run churn_app.py
 ```
 
@@ -49,8 +49,6 @@ jupyter notebook customer_churn.ipynb
 ```
 
 Run all the cells. This replaces the two `.pkl` files, and results can differ slightly with other library versions.
-
-The notebook needs pandas 2, which is why the install command includes `"pandas<3"`. With pandas 3 it stops with `KeyError: 0` in the class imbalance cell.
 
 ## Limitations
 
